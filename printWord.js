@@ -27,5 +27,5 @@ const interval = setInterval(() => {
     if(i==input.length){
         clearInterval(interval);
     }
-}, 50);
+}, 1);
 

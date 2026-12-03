@@ -25,6 +25,6 @@ function isPowerofTwo2(n) {
     return result % 1 == 0;
 }
 
-const input = 0;
+const input = 3;
 console.log(isPowerofTwo(input) ? "YES" : "NO");
 // console.log(isPowerofTwo2(input) ? "YES" : "NO");
